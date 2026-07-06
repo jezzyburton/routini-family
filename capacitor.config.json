@@ -1,0 +1,8 @@
+{
+  "appId": "com.routini.family",
+  "appName": "Routini Family",
+  "webDir": "www",
+  "ios": {
+    "contentInset": "automatic"
+  }
+}

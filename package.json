@@ -1,0 +1,20 @@
+{
+  "name": "routini-family",
+  "version": "0.1.0",
+  "description": "Routini Family — one dashboard for the whole household: shared calendar, lists, tasks and the baby's schedule.",
+  "private": true,
+  "scripts": {
+    "test": "node test/routini_family_test_harness.js",
+    "serve": "npx --yes http-server www -p 4870 -c-1",
+    "ios:add": "npx cap add ios",
+    "ios:sync": "npx cap sync ios",
+    "ios:open": "npx cap open ios"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.0.0"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/ios": "^6.0.0"
+  }
+}
