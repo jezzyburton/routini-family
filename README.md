@@ -52,3 +52,7 @@ Expect **all tests passing** before shipping any change.
 | **v0.5 — Smarter auto-planning** | Task durations, deadlines, preferred hours, fair-share balancing between adults. |
 
 See [ARCHITECTURE.md](ARCHITECTURE.md) for how each of these slots in.
+
+## For future development sessions
+
+Start with **[HANDOVER.md](HANDOVER.md)** — working rules, milestone specs (v0.2–v0.5) with acceptance criteria, and model guidance. UI/visual work follows **[UI-BRIEF.md](UI-BRIEF.md)**, which also covers the Routini Baby visual refresh.
